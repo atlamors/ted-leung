@@ -33,6 +33,30 @@
 .contactHelper { margin-top: 20px; max-width: 350px; font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
 .contactPortrait { margin-inline: var(--content-inset); max-width: 400px; }
 .contactPortrait img { width: 100%; height: auto; aspect-ratio: 9 / 11; object-fit: cover; object-position: 50% 25%; border-radius: 4px; }
+.introCopy > p.profileDetails:not(:first-child) { display: grid; gap: 4px; font-size: 14px; line-height: 1.6; }
+.profileDetails strong { color: var(--text-primary); font-weight: 500; letter-spacing: 0.06em; }
+.companySection { border-top: 1px solid var(--guide); }
+.companySection .editorial { padding-bottom: 48px; }
+.pillars { padding: 0 var(--content-inset) 72px; }
+.pillars > h3 { font-family: var(--font-newsreader), Georgia, serif; font-size: 32px; line-height: 1.2; }
+.pillarList { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 56px; margin-top: 28px; }
+.pillarList > div { border-top: 1px solid var(--guide); padding-top: 18px; }
+.pillarList dt { font-size: 17px; font-weight: 500; }
+.pillarList dd { margin-top: 8px; max-width: 480px; color: var(--text-secondary); font-size: 16px; line-height: 1.75; }
+.credentials { border-top: 1px solid var(--guide); }
+.licenceList { margin-top: 24px; }
+.licenceList > div + div { margin-top: 24px; }
+.licenceList dt { color: var(--text-primary); font-weight: 500; }
+.licenceList dd { margin-top: 4px; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.insuranceCompanies { padding: 40px var(--content-inset) 64px; }
+.insuranceCompanies .heading { max-width: 720px; }
+.insuranceCompanies > p:not(:first-child) { margin-top: 24px; }
+.logoGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+.logoGrid li { display: flex; min-width: 0; }
+.logoGrid a { display: flex; align-items: center; justify-content: center; width: 100%; min-width: 0; min-height: 144px; padding: 28px; border: 1px solid transparent; background: transparent; }
+.logoGrid a:hover { border-color: var(--guide); }
+.logoGrid a:focus-visible { outline-offset: 2px; }
+.logoGrid img { display: block; width: 100%; max-width: 240px; height: 88px; object-fit: contain; filter: grayscale(1); opacity: 0.8; }
 @media (max-width: 900px) {
  .portraitIntro { grid-template-columns: minmax(0, 1fr); }
  .portrait { max-width: 560px; margin-top: 0; }
@@ -52,4 +76,15 @@
  .contactIntro { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-block: 40px; }
  .contactPortrait { max-width: none; }
  .contactPortrait img { aspect-ratio: 4 / 3; object-position: 50% 28%; }
+ .companySection .editorial { padding-bottom: 32px; }
+ .pillars { padding-bottom: 48px; }
+ .pillarList { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+ .pillars > h3 { font-size: 28px; }
+ .insuranceCompanies { padding-block: 24px 40px; }
+ .logoGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+ .logoGrid a { min-height: 100px; padding: 14px; }
+ .logoGrid img { height: 64px; }
+}
+@media (max-width: 380px) {
+ .logoGrid a { padding: 8px; }
 }

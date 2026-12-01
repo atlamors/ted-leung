@@ -150,3 +150,180 @@ below-fold conversation photo after anchor/Back/deep-page inspection. The hero
 already preloads; no eager-loading change was made to the below-fold photo.
 No JavaScript errors were reported, but browser warnings are not globally empty.
 Production loading performance and field Core Web Vitals remain unmeasured.
+
+## November 17 correspondence update — November 23, 2026
+
+Implemented the approved content update across the existing five routes.
+Principal Partner & Owner leads the identity, with Life & Wealth Division
+secondary. The first-person biography includes Ted's practical approach,
+air-fryer comparison, BC outdoors and community interests. About now includes
+BA · CAIB, the Group 7 origin/mission/vision and seven pillars, and the two
+supplied licence identifiers. Professionals remain within the existing
+individuals-and-families audience. Shared footer affiliation and affected
+page descriptions were updated. The established design, photographs, audience
+icons, contact destinations and preview noindex/nofollow are retained.
+
+### Original artwork still required
+
+The connected mail tool exposed attachment metadata but could not retrieve
+the files, and originals were not present locally. The two G7 files and nine
+insurer attachments have been requested. No replacement or guessed artwork
+has been added. `Group7Mark` and `InsuranceCompanies` are prepared but render
+nothing until their original public assets are available; the insurer section
+requires all nine marks. Consequently, the G7 logo placements and insurer
+gallery, including its #insurance-companies anchor, are not yet part of the
+rendered preview and have not passed visual acceptance.
+
+Next: inspect the originals, verify the full identity in Family.webp, prepare
+public logo assets, populate shared content in attachment order, and review
+optical sizing, colours, proportions and accessibility across the agreed
+viewports. Keep private source correspondence outside tracked files.
+
+### Validation of the content preview
+
+Project tooling ran in WSL after verifying process.platform was linux. Full
+lint, type checking and production build passed. The final nonbreaking-space
+copy adjustment passed focused lint and another production build, including
+TypeScript validation. `git diff --check` passed.
+
+Visually inspected all five routes at 1440 × 900, 768 × 1024 and 390 × 844.
+Also reviewed credentials and contact details at 320 × 740. Text, photography,
+heading hierarchy and licence numbers fit without horizontal overflow. Lazy
+audience icons loaded when their section entered view. All five routes retain
+one H1, valid rendered local anchors and noindex/nofollow.
+
+Checked desktop navigation/current-page state, mobile menu opening and button
+closing, Escape/focus return, keyboard focus and wrapping, cross-route scroll
+unlock, the homepage approach anchor, all audience anchors and About anchors.
+Verified the Group 7 link opens its company website, and inspected mailto/tel
+destinations without contacting anyone. Ownership, qualifications, licence
+numbers, biography details, pillars and audience wording were cross-checked
+against the correspondence; the nine logo identities remain unverified.
+No local application warnings/errors were observed; errors from the external
+Group 7 site's Moment script appeared only while checking that destination.
+
+Captures and browser audit are in the ignored `.local/review/nov17-update/`
+folder. The reviewed production build runs locally on port 3107. No production
+deployment or hosting change was made. The logo portion remains incomplete
+pending the originals and its own rendered review.
+
+### Company-name section follow-up — November 23, 2026
+
+Andrew approved showing the identifiable insurer names while original artwork
+is pending. The My work section now renders below the audience cards and before
+the contact panel, with the approved heading/introduction and the working
+#insurance-companies anchor. It lists Optimum, Peace Hills, Wawanesa, Aviva,
+Gore, Intact, Economical and ICBC Autoplan in attachment order. Family.webp
+remains omitted until its full company identity can be verified. No placeholder
+logos or individual insurer links were added.
+
+This supersedes the initial hidden-section behaviour above: readable company
+names are now available independently of the artwork. The text list uses three
+columns on desktop/tablet and two on mobile; the existing nine-logo rendering
+path remains prepared for the original assets. G7 artwork is still pending.
+
+Full WSL lint, type checking and production build passed. Visually reviewed
+the new section at 1440 × 900, 768 × 1024, 390 × 844 and 320 × 740, including
+its relationship to the preceding card and following contact panel. Names and
+headings remain readable with no horizontal overflow. The section anchor
+transfers focus, preview noindex/nofollow remains intact, and browser warnings
+and errors were empty. Captures are in
+`.local/review/nov17-update/company-names/`. No deployment was performed.
+
+### Original logo integration — November 23, 2026
+
+All eleven matching attachments were found in Downloads and visually inspected.
+Family.webp identifies Family Insurance. The supplied horizontal G7 Signature
+artwork is now linked in the homepage identity, About affiliation section and
+shared footer. The separate large G7 symbol was inspected but is not needed in
+these placements. Ted's navigation wordmark is unchanged.
+
+My work now displays all nine supplied insurer marks in attachment order:
+Optimum West Insurance Company Inc., Peace Hills Insurance, Wawanesa Insurance,
+Aviva, Family Insurance, Gore Mutual, Intact, Economical Insurance and ICBC
+Autoplan. This replaces the interim company-name list. The static grid has three
+columns on desktop/tablet and two on mobile, with the ninth mark left-aligned.
+Images have company-name alt text, contained proportions and no individual
+insurer links or animation.
+
+Prepared public assets are in `public/images/logos/`. Preparation only cropped
+excess margins from supplied pixels; no artwork was redrawn or recoloured.
+Uncropped sources were copied unchanged. Source files and preparation/review
+scripts remain outside tracked files. The Optimum and Gore images have baked-in
+checkerboard backgrounds, retained as supplied; cleaner original artwork would
+resolve this remaining source-quality limitation. No logo files remain missing.
+
+Reviewed the new placements and shared footer across all five routes at
+1440 × 900, 768 × 1024 and 390 × 844, plus the complete insurer grid and footer
+at 320 × 740. All nine images load, retain proportions, and stay within the
+viewport. Verified final-item alignment, the G7 logo destination, keyboard
+focus, mobile-menu Escape/focus return, cross-route navigation and the Group 7
+anchor. Contact destinations and preview noindex/nofollow remain unchanged.
+
+Full WSL lint, type checking and production build passed. An unused variable
+warning in an ignored inspection helper was corrected and passed focused lint.
+Final production browser warnings/errors were empty. Review captures and audit
+are in `.local/review/nov17-update/original-logos/`; `logos-preview.jpg` is a crop
+of the rendered production page. The production build remains a local preview
+on port 3107, with no hosting or deployment changes.
+
+## Higher-quality monochrome insurer logos - November 23, 2026
+
+Replaced all nine insurer image files with cleaner artwork and applied the
+user-requested black-and-white treatment to the insurer grid. Eight files are
+SVGs; Peace Hills uses a larger 450px original raster logo. Gore's SVG preserves
+the source's embedded gradient masks. Both baked-in checkerboard backgrounds
+are gone. See `docs/logo-sources.md` for exact source URLs and preparation notes.
+
+Company order, alt text, equal light surfaces, three/two-column layout and the
+left-aligned final mobile item are retained. Narrow-screen card padding is 8px
+below 381px to leave more room for the marks. G7 placements and site copy are
+unchanged. Superseded prepared email images are kept in ignored `.local/`.
+
+Visually inspected the grid at 1440 x 900, 768 x 1024, 390 x 844 and 320 x 740.
+All nine images load with contained proportions, grayscale styling and no
+horizontal overflow. Verified mobile-menu opening and Escape/focus return,
+the section anchor, accessible names, absence of individual insurer links,
+and preview noindex/nofollow. The production desktop and final 320px adjustment
+were rechecked after building. Browser console warnings/errors were empty.
+
+WSL lint, type checking and production build all passed; `git diff --check`
+passed. Review images and DOM observations are saved under
+`.local/review/monochrome-logos/`. The reviewed production build runs locally
+on port 3107. No deployment or hosting changes were made.
+
+## Transparent logo grid - November 26, 2026
+
+Removed the insurer tiles' white backgrounds and visible borders, preserving
+their existing spacing. Set the nine grayscale logos to 80% opacity.
+The WSL production build and `git diff --check` passed, and the generated CSS
+contains the transparent background and 0.8 opacity rules. Preview runs locally
+on port 3107.
+
+Visual verification is pending: browser inventory and a direct preview request
+both returned "Local browser use is disabled in Work settings." Browser access
+was requested from the user. No new visual-review claim or screenshot is made.
+
+## Clickable insurer logos - December 1, 2026
+
+At the user's request, all nine insurer logos now link to their respective
+official websites in new tabs. Each anchor has `target="_blank"`,
+`rel="noopener noreferrer"`, and a company-specific accessible name and tooltip
+that announce the new tab. The full existing tile area is clickable, with a
+subtle hover border and a visible keyboard-focus outline. The transparent
+background, grayscale artwork, 80% opacity, order and responsive spacing remain.
+Destinations and the Economical-to-Definity redirect are documented in
+`docs/logo-sources.md`. G7 links retain their existing behavior.
+
+WSL lint, type checking, production build and `git diff --check` passed. The
+production preview service was restarted without restarting its tunnel. The
+public My work page returned HTTP 200; its generated HTML contains all nine
+expected HTTPS links, new-tab targets, protective rel attributes, image elements
+and accessible labels. The served CSS contains the hover/focus rules and 80%
+opacity, and preview noindex/nofollow is retained. Both WSL preview services are
+active. The link audit is saved in ignored `.local/insurer-links-check.json`.
+
+Desktop, tablet and mobile visual review, hover/focus interaction and actual
+new-tab click checks remain pending: opening the preview in the browser tool
+returned "Local browser use is disabled in Work settings." HTML and CSS checks
+do not replace that visual and interaction review; no new screenshots are claimed.

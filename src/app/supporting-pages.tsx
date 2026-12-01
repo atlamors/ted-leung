@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Arrow, ContactDetails, ContactPanel, Eyebrow, PageShell } from "./site-sections";
-import { contactDetails } from "./site-content";
+import { Arrow, ContactDetails, ContactPanel, Eyebrow, Group7Mark, InsuranceCompanies, PageShell } from "./site-sections";
+import { contactDetails, group7, profile } from "./site-content";
 import styles from "./page.module.css";
 import inner from "./supporting-pages.module.css";
 
@@ -10,25 +10,60 @@ export function AboutPage() {
     <section className={inner.portraitIntro} aria-labelledby="about-title">
       <div className={inner.introCopy}><Eyebrow>About me</Eyebrow>
         <h1 id="about-title" className={inner.title}>I’m Ted.<br />Let’s start there.</h1>
-        <p className={inner.lead}>I’m Ted Leung, Principal Partner at Group 7 Insurance Brokers, Life &amp; Wealth Division.</p>
-        <p>I value being easy to talk to. If you have a question or would like to introduce yourself, get in touch.</p>
-        <a href="#my-approach" className={styles.textLink}>My approach <Arrow down /></a>
+        <p className={inner.lead}>I’m Ted Leung, {profile.role} at {group7.name}.</p>
+        <p className={inner.profileDetails}><strong>{profile.qualifications}</strong><span>{profile.division}</span></p>
+        <p>Life is full of surprises. Your insurance shouldn’t be one of them.</p>
+        <nav className={inner.sectionLinks} aria-label="Explore about me">
+          <a href="#my-approach">My approach</a>
+          <a href="#group-7">My connection to Group 7</a>
+          <a href="#credentials">Credentials</a>
+        </nav>
       </div>
       <figure className={inner.portrait}><Image src="/images/ted-leung-seated.jpg" alt="Ted Leung seated in a light grey suit." width={1067} height={1600} sizes="(max-width: 900px) 85vw, 550px" preload /></figure>
     </section>
     <section id="my-approach" tabIndex={-1} className={inner.editorial} aria-labelledby="approach-title">
       <div><Eyebrow>My approach</Eyebrow><h2 id="approach-title" className={inner.heading}>A conversation<br />comes first.</h2></div>
-      <div className={inner.prose}><p className={inner.lead}>I want to hear what brought you here.</p>
-        <p>It might be a change at home, a question about your business, or something you’ve been meaning to ask about insurance. You don’t need to arrive with everything worked out.</p>
-        <p>That’s what “Insurance as Hope” means to me: looking after the people and plans that matter to you.</p>
+      <div className={inner.prose}><p className={inner.lead}>I help people protect what they can’t afford to lose, without paying for coverage they don’t need.</p>
+        <p>Most people spend hours researching a $30 air fryer and five minutes choosing their insurance. That’s where I come in.</p>
+        <p>I help families, professionals, and business owners make sense of their options with practical, plain-English explanations, honest advice, and no pressure. There’s room for a little humour, too: “I’ll deal with it later” is rarely a great financial strategy.</p>
+        <p>For me, “Insurance as Hope” means understanding the people and plans that matter to you, then helping you make insurance decisions with confidence. Great insurance is about people as much as policies.</p>
+        <p>When I’m not helping clients, you’ll likely find me enjoying British Columbia’s outdoors and supporting my local community.</p>
         <Link href="/my-work" className={styles.textLink}>Explore my work <Arrow /></Link>
       </div>
-    </section><ContactPanel />
+    </section>
+    <section id="group-7" tabIndex={-1} className={inner.companySection} aria-labelledby="group-7-title">
+      <div className={inner.editorial}>
+        <div><Eyebrow>Founded on friendship</Eyebrow><h2 id="group-7-title" className={inner.heading}>My connection<br />to Group 7.</h2><Group7Mark /></div>
+        <div className={inner.prose}>
+          <p className={inner.lead}>I’m a Principal Partner &amp; Owner at Group 7 Insurance Brokers.</p>
+          <p>Group 7 began with a group of friends in insurance, plenty of coffee, and a shared question: why did insurance so often feel impersonal? They wanted to build a brokerage where clients were known by their stories, not just their policy numbers.</p>
+          <p>Group 7’s mission is to make insurance personal again, through trusted advice, attentive service, and genuine relationships. Its vision is to become British Columbia’s most trusted relationship-based brokerage, supporting clients and their families for generations.</p>
+          <p>That’s a philosophy I share: relationships first, insurance second.</p>
+        </div>
+      </div>
+      <div className={inner.pillars}>
+        <h3>Group 7’s seven pillars</h3>
+        <dl className={inner.pillarList}>{group7.pillars.map(pillar => <div key={pillar.title}>
+          <dt>{pillar.title}</dt><dd>{pillar.copy}</dd>
+        </div>)}</dl>
+        <a href={group7.href} className={styles.textLink}>Visit Group 7 Insurance <Arrow /></a>
+      </div>
+    </section>
+    <section id="credentials" tabIndex={-1} className={`${inner.editorial} ${inner.credentials}`} aria-labelledby="credentials-title">
+      <div><Eyebrow>Qualifications &amp; licensing</Eyebrow><h2 id="credentials-title" className={inner.heading}>Professional<br />credentials.</h2></div>
+      <div className={inner.prose}>
+        <p className={inner.lead}>{profile.qualifications}</p>
+        <dl className={inner.licenceList}>{profile.licences.map(licence => <div key={licence.label}>
+          <dt>{licence.label}</dt><dd>{licence.number}</dd>
+        </div>)}</dl>
+      </div>
+    </section>
+    <ContactPanel />
   </PageShell>;
 }
 
 const audiences = [
-  { id: "individuals-and-families", title: "Individuals and families", icon: "families-home", copy: "Tell me about your family and any changes that have raised questions about insurance.", questions: ["Who depends on you, and in what ways?", "What changes at home are prompting questions?", "Which plans or responsibilities would you like to talk through?"] },
+  { id: "individuals-and-families", title: "Individuals and families", icon: "families-home", copy: "I work with individuals, families, and professionals. Tell me about the changes at home or in your career that have raised questions about insurance.", questions: ["Who depends on you, and in what ways?", "What changes at home or at work are prompting questions?", "Which plans or responsibilities would you like to talk through?"] },
   { id: "business-owners", title: "Business owners", icon: "business-briefcase", copy: "I’d like to understand your business and the people who rely on it.", questions: ["How do your business and personal responsibilities fit together?", "Who relies on the business day to day?", "What changes or next steps are on your mind?"] },
   { id: "contractors", title: "Contractors", icon: "contractors-hard-hat", copy: "Tell me how your work changes through the year and who depends on your income.", questions: ["What does a typical working year look like for you?", "Who works alongside you or depends on your income?", "What commitments would you like to understand more clearly?"] },
 ];
@@ -37,19 +72,19 @@ export function WorkPage() {
   return <PageShell>
     <section className={inner.wideIntro} aria-labelledby="work-title"><Eyebrow>My work</Eyebrow>
       <h1 id="work-title" className={inner.title}>Who I work with.</h1>
-      <p className={inner.lead}>These are some of the questions we can talk through.</p>
+      <p className={inner.lead}>Individuals, families, professionals, business owners, and contractors: let’s start with what matters to you.</p>
       <nav className={inner.sectionLinks} aria-label="Explore my work">{audiences.map(a => <a key={a.id} href={`#${a.id}`}>{a.title}</a>)}</nav>
     </section>
     <div className={`${styles.audienceList} ${inner.workList}`}>{audiences.map((a, index) => <section key={a.id} id={a.id} tabIndex={-1} aria-labelledby={`${a.id}-title`} className={styles.audience} data-audience={index}>
       <div className={styles.audienceHeading}><div className={styles.audienceIcon} aria-hidden="true"><Image src={`/images/card-icons/${a.icon}.png`} alt="" fill sizes="(max-width: 900px) 76px, 87px" /></div><h2 id={`${a.id}-title`} className={inner.audienceTitle}>{a.title}</h2></div>
       <div className={styles.audienceCopy}><p>{a.copy}</p><h3 className={inner.questionLabel}>Questions we might start with</h3><ul className={inner.questions}>{a.questions.map(q => <li key={q}>{q}</li>)}</ul><Link href="/contact" className={styles.audienceLink}><span>Let’s start a conversation</span><Arrow /></Link></div>
-    </section>)}</div><ContactPanel />
+    </section>)}</div><InsuranceCompanies /><ContactPanel />
   </PageShell>;
 }
 
 export function ConnectionsPage() {
   return <PageShell>
-    <section className={inner.wideIntro} aria-labelledby="connections-title"><Eyebrow>Connections</Eyebrow><h1 id="connections-title" className={`${inner.title} ${inner.connectionsTitle}`}>I’d like to hear what you’re working on.</h1><p className={inner.lead}>I welcome introductions to business owners, contractors, and fellow professionals.</p></section>
+    <section className={inner.wideIntro} aria-labelledby="connections-title"><Eyebrow>Connections</Eyebrow><h1 id="connections-title" className={`${inner.title} ${inner.connectionsTitle}`}>I’d like to hear what you’re working on.</h1><p className={inner.lead}>Good relationships start with a conversation. I welcome introductions to business owners, contractors, and fellow professionals.</p></section>
     <figure className={inner.groupPhoto}><Image src="/images/ted-leung-connections.jpg" alt="Ted Leung with a group of five other people in a bright indoor space." width={1600} height={1067} sizes="(max-width: 900px) 85vw, 1200px" preload /></figure>
     <section className={inner.editorial} aria-labelledby="relationship-title"><div><Eyebrow>Relationships first</Eyebrow><h2 id="relationship-title" className={inner.heading}>Let’s compare notes.</h2></div><div className={inner.prose}><p>Tell me a little about your work and what prompted you to get in touch.</p><h3>Exchange ideas</h3><p>What are you working on or thinking about? I’d like to hear your perspective.</p><h3>Make an introduction</h3><p>Know someone I should meet? Tell me a little about them and why you thought of connecting us.</p><h3>Explore working together</h3><p>Have an idea for working together? Send me a short outline.</p></div></section><ContactPanel />
   </PageShell>;

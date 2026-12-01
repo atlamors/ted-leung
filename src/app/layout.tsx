@@ -18,7 +18,7 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   title: "Ted Leung | Insurance as Hope.",
   description:
-    "I’m Ted Leung, Principal Partner at Group 7 Insurance Brokers, Life & Wealth Division. Learn about my approach to insurance and connect with me.",
+    "Meet Ted Leung, Principal Partner & Owner at Group 7 Insurance Brokers. Practical insurance advice, personal relationships, and Insurance as Hope.",
   robots: { index: false, follow: false },
 };
 

@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import SiteHeader from "./site-header";
-import { ContactPanel, SiteFooter } from "./site-sections";
+import { ContactPanel, Group7Mark, SiteFooter } from "./site-sections";
+import { group7, profile } from "./site-content";
 import styles from "./page.module.css";
 
 function Eyebrow({ children }: { children: string }) {
@@ -35,8 +36,9 @@ export default function Home() {
             <div className={styles.introduction}>
               <div className={styles.identity}>
                 <Eyebrow>Ted Leung</Eyebrow>
-                <p>Principal Partner, Group 7 Insurance Brokers</p>
-                <p>Life &amp; Wealth Division</p>
+                <p>{profile.role}, <a href={group7.href} className={styles.companyTextLink}>{group7.name}</a></p>
+                <p>{profile.division}</p>
+                <Group7Mark />
               </div>
               <h1 id="introduction" className={styles.title}>
                 Insurance<br />as Hope.
@@ -79,13 +81,14 @@ export default function Home() {
               </h2>
               <div className={styles.outlookBody}>
                 <p>
-                  A family home. A small business. A contractor’s livelihood.
-                  Each carries a different set of responsibilities.
+                  I start by understanding the people, plans, and responsibilities
+                  that matter to you. Then we can talk about protecting what you
+                  can’t afford to lose, without paying for coverage you don’t need.
                 </p>
                 <p>
-                  Before we talk about insurance, I want to understand what
-                  you’re building, who depends on you, and what you want
-                  to protect. That’s where “Insurance as Hope” begins for me.
+                  Expect plain-English explanations, honest advice, and no
+                  pressure. That’s where “Insurance as Hope” begins for me:
+                  helping you feel more confident about what comes next.
                 </p>
               </div>
             </div>
@@ -108,12 +111,12 @@ export default function Home() {
             </div>
             <div className={styles.sectionCopy}>
               <p className={styles.biographyLead}>
-                I’m Ted Leung, Principal Partner at Group 7 Insurance Brokers,
-                Life &amp; Wealth Division.
+                I’m Ted Leung, {profile.role} at {group7.name}.
               </p>
               <p>
-                I value being easy to talk to. If you have a question or would
-                like to introduce yourself, get in touch.
+                I help people make sense of insurance with practical advice,
+                genuine care, and a little humour. Away from work, I enjoy
+                British Columbia’s outdoors and supporting my local community.
               </p>
               <Link href="/about-me" className={styles.textLink}>More about me <Arrow /></Link>
             </div>
@@ -130,8 +133,8 @@ export default function Home() {
               </div>
               <div className={styles.sectionCopy}>
                 <p>
-                  I welcome questions from individuals and families, business
-                  owners, and contractors.
+                  I welcome questions from individuals, families, professionals,
+                  business owners, and contractors.
                 </p>
                 <Link href="/my-work" className={styles.textLink}>Explore my work <Arrow /></Link>
               </div>
@@ -141,7 +144,7 @@ export default function Home() {
                 {
                   title: "Individuals and families",
                   icon: "families-home",
-                  copy: "A change at home can raise new questions about insurance. Tell me what’s changed and who you’re looking after.",
+                  copy: "I help individuals, families, and professionals make sense of insurance as life and work change. Tell me what’s on your mind and who you’re looking after.",
                   contactLink: "Let’s talk about your future",
                 },
                 {
@@ -191,7 +194,8 @@ export default function Home() {
                 fellow professionals.
               </p>
               <p>
-                Tell me a little about your work and what prompted you to get in touch.
+                Good relationships start with a conversation. Tell me a little
+                about your work and what prompted you to get in touch.
               </p>
               <a href="#contact" className={styles.textLink}>
                 Let’s connect <Arrow down />
