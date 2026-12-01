@@ -27,7 +27,7 @@ export function InsuranceCompanies() {
   return <section id="insurance-companies" tabIndex={-1} className={inner.insuranceCompanies} aria-labelledby="insurance-companies-title">
     <Eyebrow>Through Group 7</Eyebrow>
     <h2 id="insurance-companies-title" className={inner.heading}>Insurance companies Group 7 works with</h2>
-    <p className={inner.prose}>Through Group 7, we work with the insurance companies shown below.</p>
+    <p className={inner.prose}>Through Group 7, we work with the insurance companies shown below. These relationships support the options we can explore together.</p>
     <ul className={inner.logoGrid}>
       {insuranceCompanyLogos.map(logo => <li key={logo.name}>
         <a href={logo.href} target="_blank" rel="noopener noreferrer"
@@ -48,14 +48,20 @@ export function ContactDetails({ className = "" }: { className?: string }) {
   </div>;
 }
 
-export function ContactPanel() {
+export function ContactPanel({
+  heading = <>I’d be glad<br /> to hear from you.</>,
+  children,
+}: {
+  heading?: ReactNode;
+  children?: ReactNode;
+}) {
   return <section id="contact" tabIndex={-1} className={styles.contact} aria-labelledby="contact-heading">
     <div className={styles.sectionHeading}>
       <Eyebrow>Let’s connect</Eyebrow>
-      <h2 id="contact-heading" className={styles.sectionTitle}>I’d be glad<br /> to hear from you.</h2>
+      <h2 id="contact-heading" className={styles.sectionTitle}>{heading}</h2>
     </div>
     <div className={styles.sectionCopy}>
-      <p>Have an insurance question or an introduction in mind? Email or call me.</p>
+      {children ?? <p>Have an insurance question or an introduction in mind? Email or call me.</p>}
       <a href={contactDetails.emailHref} className={`${styles.primaryLink} ${styles.emailButton}`}>Email me <Arrow /></a>
       <ContactDetails />
     </div>

@@ -25,7 +25,7 @@ export function AboutPage() {
       <div><Eyebrow>My approach</Eyebrow><h2 id="approach-title" className={inner.heading}>A conversation<br />comes first.</h2></div>
       <div className={inner.prose}><p className={inner.lead}>I help people protect what they can’t afford to lose, without paying for coverage they don’t need.</p>
         <p>Most people spend hours researching a $30 air fryer and five minutes choosing their insurance. That’s where I come in.</p>
-        <p>I help families, professionals, and business owners make sense of their options with practical, plain-English explanations, honest advice, and no pressure. There’s room for a little humour, too: “I’ll deal with it later” is rarely a great financial strategy.</p>
+        <p>I help families, professionals, and business owners make sense of their options with practical, plain-English explanations, honest advice, and no pressure.</p>
         <p>For me, “Insurance as Hope” means understanding the people and plans that matter to you, then helping you make insurance decisions with confidence. Great insurance is about people as much as policies.</p>
         <p>When I’m not helping clients, you’ll likely find me enjoying British Columbia’s outdoors and supporting my local community.</p>
         <Link href="/my-work" className={styles.textLink}>Explore my work <Arrow /></Link>
@@ -63,22 +63,57 @@ export function AboutPage() {
 }
 
 const audiences = [
-  { id: "individuals-and-families", title: "Individuals and families", icon: "families-home", copy: "I work with individuals, families, and professionals. Tell me about the changes at home or in your career that have raised questions about insurance.", questions: ["Who depends on you, and in what ways?", "What changes at home or at work are prompting questions?", "Which plans or responsibilities would you like to talk through?"] },
-  { id: "business-owners", title: "Business owners", icon: "business-briefcase", copy: "I’d like to understand your business and the people who rely on it.", questions: ["How do your business and personal responsibilities fit together?", "Who relies on the business day to day?", "What changes or next steps are on your mind?"] },
-  { id: "contractors", title: "Contractors", icon: "contractors-hard-hat", copy: "Tell me how your work changes through the year and who depends on your income.", questions: ["What does a typical working year look like for you?", "Who works alongside you or depends on your income?", "What commitments would you like to understand more clearly?"] },
+  {
+    id: "individuals-and-families", title: "Individuals and families", icon: "families-home",
+    copy: [
+      "Starting a family, changing jobs, or taking on new financial responsibilities can change what you need from your insurance.",
+      "I help you connect those changes to the decisions in front of you: what matters most to protect, how your options differ, and what coverage you may not need. The aim is to make those choices easier to understand.",
+    ],
+    question: "What has changed since you last looked at your insurance?",
+    contactLink: "Talk to me about your situation",
+  },
+  {
+    id: "business-owners", title: "Business owners", icon: "business-briefcase",
+    copy: [
+      "When you own a business, decisions at work can affect your household, your future plans, and the people who rely on you.",
+      "We can look at your business and personal responsibilities together. I’ll help you identify the questions worth asking and understand your insurance options in that wider context.",
+    ],
+    question: "What would you most want to keep on track if your circumstances changed?",
+    contactLink: "Talk to me about your business",
+  },
+  {
+    id: "contractors", title: "Contractors", icon: "contractors-hard-hat",
+    copy: [
+      "Your working year may include changing projects, busy periods, and gaps between jobs. Your insurance conversation should reflect how you actually earn a living.",
+      "We can talk through your work, the people who depend on your income, and the commitments you need to meet. That gives us a practical starting point for considering your options.",
+    ],
+    question: "What does a typical working year look like for you—and what needs to keep going when work changes?",
+    contactLink: "Talk to me about your work",
+  },
 ];
 
 export function WorkPage() {
   return <PageShell>
     <section className={inner.wideIntro} aria-labelledby="work-title"><Eyebrow>My work</Eyebrow>
-      <h1 id="work-title" className={inner.title}>Who I work with.</h1>
-      <p className={inner.lead}>Individuals, families, professionals, business owners, and contractors: let’s start with what matters to you.</p>
+      <h1 id="work-title" className={inner.title}>Let’s make sense of your insurance.</h1>
+      <p className={inner.lead}>Whether you’re looking after your family, building a business, or working for yourself, your insurance should reflect your responsibilities and plans.</p>
+      <p className={inner.lead}>I help individuals, families, professionals, business owners, and contractors understand their options and make informed decisions. Bring me your questions—we can start with what matters to you.</p>
       <nav className={inner.sectionLinks} aria-label="Explore my work">{audiences.map(a => <a key={a.id} href={`#${a.id}`}>{a.title}</a>)}</nav>
     </section>
     <div className={`${styles.audienceList} ${inner.workList}`}>{audiences.map((a, index) => <section key={a.id} id={a.id} tabIndex={-1} aria-labelledby={`${a.id}-title`} className={styles.audience} data-audience={index}>
       <div className={styles.audienceHeading}><div className={styles.audienceIcon} aria-hidden="true"><Image src={`/images/card-icons/${a.icon}.png`} alt="" fill sizes="(max-width: 900px) 76px, 87px" /></div><h2 id={`${a.id}-title`} className={inner.audienceTitle}>{a.title}</h2></div>
-      <div className={styles.audienceCopy}><p>{a.copy}</p><h3 className={inner.questionLabel}>Questions we might start with</h3><ul className={inner.questions}>{a.questions.map(q => <li key={q}>{q}</li>)}</ul><Link href="/contact" className={styles.audienceLink}><span>Let’s start a conversation</span><Arrow /></Link></div>
-    </section>)}</div><InsuranceCompanies /><ContactPanel />
+      <div className={styles.audienceCopy}>
+        {a.copy.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+        <h3 className={inner.questionLabel}>A useful starting point</h3>
+        <p className={inner.questionPrompt}>{a.question}</p>
+        <Link href="/contact" className={styles.audienceLink}><span>{a.contactLink}</span><Arrow /></Link>
+      </div>
+    </section>)}</div>
+    <InsuranceCompanies />
+    <ContactPanel heading="What would you like to understand?">
+      <p>Perhaps something has changed, you’re unsure about your existing coverage, or you’d like a clearer explanation of your options.</p>
+      <p>Tell me where you’re starting. We can take the conversation from there.</p>
+    </ContactPanel>
   </PageShell>;
 }
 

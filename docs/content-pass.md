@@ -327,3 +327,44 @@ Desktop, tablet and mobile visual review, hover/focus interaction and actual
 new-tab click checks remain pending: opening the preview in the browser tool
 returned "Local browser use is disabled in Work settings." HTML and CSS checks
 do not replace that visual and interaction review; no new screenshots are claimed.
+
+## Focused narrative copy pass - December 1, 2026
+
+The user approved implementing the proposed copy after preserving the current
+site on a holding branch. `holding/pre-copy-pass` records the full prior site at
+`90dbf0e`, including ownership, credentials, G7 content, prepared insurer artwork,
+transparent 80% monochrome styling and new-tab insurer links. That branch is
+backed up on origin. The copy update is on `main`.
+
+The homepage now moves from the introduction to audiences, approach, Ted's
+biography, networking and contact. Its hero explains the practical offer and
+links to #my-work. Existing #outlook, #about-me, #my-work, #connections and
+#contact destinations remain. The networking teaser leads to /connections.
+
+My work now explains the relevance of insurance to each audience before one
+starting question and a specific contact invitation. Its introduction uses the
+approved broad positioning across individuals, families, professionals, business
+owners and contractors. The insurer introduction connects Group 7 relationships
+to the options visitors can discuss. Life & Wealth Division remains a secondary
+professional affiliation, without narrowing the page's service wording.
+
+Home and My work have their proposed closing invitations. The shared contact
+component accepts page-specific wording while retaining the existing About and
+Connections invitations and all direct contact destinations. About retains the
+air-fryer comparison and removes the additional financial-strategy joke.
+Photography, credentials, company pillars, logo assets, nine insurer links and
+their styling are preserved. My work metadata matches the new copy.
+
+WSL lint, type checking and production build passed; `git diff --check` passed.
+The existing preview service was restarted on port 3107 without changing the
+tunnel. All five public routes returned HTTP 200. Response-HTML checks verified
+the homepage section order, new headings and copy, one H1 per page, unique IDs,
+valid local anchor targets, three audience prompts, nine insurer new-tab links,
+exact licence identifiers and preview noindex/nofollow. The read-only HTTP
+audit is saved in ignored `.local/copy-pass-http-check.json`.
+
+Visual acceptance is still pending. Opening the preview through the browser
+tool returned "Local browser use is disabled in Work settings." Desktop,
+tablet and mobile composition, text wrapping, hover/focus states, navigation
+and actual new-tab interactions have not been rechecked for this copy pass.
+No new visual verification or screenshots are claimed.
