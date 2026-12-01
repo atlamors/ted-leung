@@ -12,7 +12,6 @@
 .portrait img { width: 100%; height: auto; max-height: 700px; object-fit: cover; border-radius: 4px; }
 .wideIntro { padding: 72px var(--content-inset) 56px; }
 .wideIntro .title { max-width: 960px; }
-.wideIntro .lead + .lead { margin-top: 20px; }
 .wideIntro .connectionsTitle { max-width: 1050px; }
 .editorial { display: grid; grid-template-columns: 52% minmax(0, 1fr); padding-block: 88px; }
 .editorial > div { min-width: 0; padding-inline: var(--content-inset); }
@@ -27,7 +26,6 @@
 .workList > section { display: grid; grid-template-columns: 52% minmax(0, 1fr); }
 .audienceTitle { font-size: clamp(27px, 2.6vw, 36px); line-height: 1.2; letter-spacing: -0.7px; text-box-trim: trim-both; text-box-edge: cap alphabetic; }
 .workList .questionLabel { margin-top: 28px; color: var(--text-primary); font-family: var(--font-hanken-grotesk), Arial, sans-serif; font-size: 15px; font-weight: 600; line-height: 1.6; letter-spacing: 0; text-box-trim: none; }
-.workList p + p { margin-top: 20px; }
 .questionPrompt { margin-top: 12px; }
 .contactIntro { display: grid; grid-template-columns: 52% minmax(0, 1fr); align-items: center; padding-block: 64px; }
 .contactCopy { padding-inline: var(--content-inset); }

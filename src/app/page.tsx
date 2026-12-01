@@ -57,16 +57,68 @@ export default function Home() {
 
             <div className={styles.heroSupporting}>
               <p className={styles.heroDescription}>
-                I help you understand your insurance options and protect what
-                matters—without paying for coverage you don’t need.
-              </p>
-              <p className={styles.heroDescription}>
                 For the family you care for, the business you’ve built,
                 and the people who count on you.
               </p>
-              <a className={styles.primaryLink} href="#my-work">
-                How I can help <Arrow down />
+              <a className={styles.primaryLink} href="#outlook">
+                My approach <Arrow down />
               </a>
+            </div>
+          </section>
+
+          <section id="outlook" tabIndex={-1} className={styles.outlook}
+            aria-labelledby="outlook-heading">
+            <div className={styles.outlookMotif} aria-hidden="true">
+              <Image src="/images/pocket-square-fan.png" alt=""
+                width={1254} height={1254}
+                sizes="(max-width: 700px) 112px, (max-width: 900px) 144px, 156px"
+                className={styles.outlookMotifImage} />
+            </div>
+            <div className={styles.outlookCopy}>
+              <Eyebrow>My approach</Eyebrow>
+              <h2 id="outlook-heading">
+                A conversation<br />comes first.
+              </h2>
+              <div className={styles.outlookBody}>
+                <p>
+                  I start by understanding the people, plans, and responsibilities
+                  that matter to you. Then we look at protecting what you can’t
+                  afford to lose, without paying for coverage you don’t need.
+                </p>
+                <p>
+                  Expect plain-English explanations, honest advice, and no
+                  pressure. That’s where “Insurance as Hope” begins: helping
+                  you feel more confident about what comes next.
+                </p>
+              </div>
+            </div>
+            <div className={styles.conversationColumn}>
+              <figure className={styles.conversation}>
+                <Image src="/images/ted-leung-conversation.jpg"
+                  alt="Ted Leung talking over coffee with two people."
+                  width={1600} height={1067}
+                  sizes="(max-width: 700px) calc(100vw - 88px), (max-width: 900px) 85vw, 540px"
+                  className={styles.conversationImage} />
+              </figure>
+            </div>
+          </section>
+
+          <section id="about-me" tabIndex={-1} className={styles.about}
+            aria-labelledby="about-heading">
+            <div className={styles.sectionHeading}>
+              <Eyebrow>About me</Eyebrow>
+              <h2 id="about-heading" className={styles.aboutTitle}>I’m Ted.</h2>
+            </div>
+            <div className={styles.sectionCopy}>
+              <p className={styles.biographyLead}>
+                I’m Ted Leung, {profile.role} at {group7.name}.
+              </p>
+              <p>
+                I bring practical advice, genuine care, and a little humour to
+                insurance conversations. Away from work, I enjoy British
+                Columbia’s outdoors and supporting my local community.
+              </p>
+              <Link href="/about-me" className={styles.textLink}>More about me <Arrow /></Link>
             </div>
           </section>
 
@@ -81,9 +133,9 @@ export default function Home() {
               </div>
               <div className={styles.sectionCopy}>
                 <p>
-                  Insurance questions often start with a change in your life
-                  or work. You don’t need to know which policy to ask about.
-                  We can start with what’s happening and what you want to protect.
+                  I welcome questions from individuals, families, professionals,
+                  business owners, and contractors. We can start with what’s
+                  happening in your life or work.
                 </p>
                 <Link href="/my-work" className={styles.textLink}>Explore how I can help <Arrow /></Link>
               </div>
@@ -93,19 +145,19 @@ export default function Home() {
                 {
                   title: "Individuals and families",
                   icon: "families-home",
-                  copy: "Starting a family, changing careers, or taking on new responsibilities? I help individuals, families, and professionals make sense of their insurance options as life changes.",
+                  copy: "Starting a family or changing careers? I help individuals, families, and professionals understand their insurance options as life changes.",
                   contactLink: "Let’s talk about your future",
                 },
                 {
                   title: "Business owners",
                   icon: "business-briefcase",
-                  copy: "Your business and personal plans are closely connected. I help you consider those responsibilities together, with the people who depend on you in mind.",
+                  copy: "Your business and personal plans are closely connected. We can consider them together, with the people who depend on you in mind.",
                   contactLink: "Let’s talk about your business",
                 },
                 {
                   title: "Contractors",
                   icon: "contractors-hard-hat",
-                  copy: "Your projects, income, and working year may vary. Let’s look at your insurance in the context of how you work and the commitments you need to meet.",
+                  copy: "Projects and income can change throughout the year. Let’s talk about how you work and the commitments you need to meet.",
                   contactLink: "Let’s talk about your work",
                 },
               ].map((audience, index) => (
@@ -129,72 +181,6 @@ export default function Home() {
             </div>
           </section>
 
-          <section id="outlook" tabIndex={-1} className={styles.outlook}
-            aria-labelledby="outlook-heading">
-            <div className={styles.outlookMotif} aria-hidden="true">
-              <Image src="/images/pocket-square-fan.png" alt=""
-                width={1254} height={1254}
-                sizes="(max-width: 700px) 112px, (max-width: 900px) 144px, 156px"
-                className={styles.outlookMotifImage} />
-            </div>
-            <div className={styles.outlookCopy}>
-              <Eyebrow>My approach</Eyebrow>
-              <h2 id="outlook-heading">
-                A conversation<br />comes first.
-              </h2>
-              <div className={styles.outlookBody}>
-                <p>
-                  Before we talk about coverage, I want to understand your
-                  situation: who depends on you, what you’re working towards,
-                  and what has prompted you to look at your insurance.
-                </p>
-                <p>
-                  Then we can work through your options. I’ll explain them in
-                  plain English, answer your questions, and help you consider
-                  what makes sense for you.
-                </p>
-                <p>
-                  That’s what “Insurance as Hope” means to me: feeling more
-                  confident about what comes next because you understand the
-                  decisions you’re making today.
-                </p>
-              </div>
-            </div>
-            <div className={styles.conversationColumn}>
-              <figure className={styles.conversation}>
-                <Image src="/images/ted-leung-conversation.jpg"
-                  alt="Ted Leung talking over coffee with two people."
-                  width={1600} height={1067}
-                  sizes="(max-width: 700px) calc(100vw - 88px), (max-width: 900px) 85vw, 540px"
-                  className={styles.conversationImage} />
-              </figure>
-            </div>
-          </section>
-
-          <section id="about-me" tabIndex={-1} className={styles.about}
-            aria-labelledby="about-heading">
-            <div className={styles.sectionHeading}>
-              <Eyebrow>About me</Eyebrow>
-              <h2 id="about-heading" className={styles.aboutTitle}>I’m Ted.</h2>
-            </div>
-            <div className={styles.sectionCopy}>
-              <p className={styles.biographyLead}>
-                Insurance is personal. The advice should be, too.
-              </p>
-              <p>
-                I’m Ted Leung, {profile.role} at {group7.name}. My approach
-                combines practical advice, genuine care, and a little humour.
-                I want you to feel comfortable asking questions—including the
-                ones you think you should already know the answer to.
-              </p>
-              <p>
-                Away from work, I enjoy
-                British Columbia’s outdoors and supporting my local community.
-              </p>
-              <Link href="/about-me" className={styles.textLink}>More about me <Arrow /></Link>
-            </div>
-          </section>
-
           <section id="connections" tabIndex={-1} className={styles.connections}
             aria-labelledby="connections-heading">
             <div className={styles.sectionHeading}>
@@ -205,13 +191,9 @@ export default function Home() {
             </div>
             <div className={styles.sectionCopy}>
               <p>
-                I also welcome connections beyond an insurance conversation.
-              </p>
-              <p>
-                If you’re a business owner, contractor, or fellow professional,
-                I’d enjoy hearing about your work. There may be ideas to
-                exchange, someone worth introducing, or an opportunity to
-                work together.
+                I welcome introductions to business owners, contractors, and
+                fellow professionals. Let’s exchange ideas, make an introduction,
+                or explore working together.
               </p>
               <Link href="/connections" className={styles.textLink}>
                 Explore connections <Arrow />
@@ -220,7 +202,7 @@ export default function Home() {
           </section>
 
           <ContactPanel heading="Let’s start with your question.">
-            <p>You don’t need to have everything figured out before getting in touch. Tell me what’s happening and what you’d like to understand.</p>
+            <p>Tell me what’s happening and what you’d like to understand. We can take it from there.</p>
           </ContactPanel>
         </main>
 

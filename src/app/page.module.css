@@ -144,8 +144,6 @@
   text-wrap: pretty;
 }
 
-.heroDescription + .heroDescription { margin-top: 16px; }
-
 .primaryLink {
   margin-top: 28px;
   padding: 12px 22px;

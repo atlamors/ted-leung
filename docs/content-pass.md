@@ -368,3 +368,39 @@ tool returned "Local browser use is disabled in Work settings." Desktop,
 tablet and mobile composition, text wrapping, hover/focus states, navigation
 and actual new-tab interactions have not been rechecked for this copy pass.
 No new visual verification or screenshots are claimed.
+
+## Narrative refinement after visual review - December 1, 2026
+
+The user approved a smaller revision after the rendered comparison with
+`holding/pre-copy-pass` showed that the expanded copy delayed useful content.
+The homepage again follows introduction, approach, About, audiences, Connections,
+and contact. Its original supporting line and #outlook button are restored.
+Two approach paragraphs retain protecting what matters, avoiding unnecessary
+coverage, plain-English explanations, honest advice, and no pressure.
+
+Home summaries and audience cards are shorter. Connections still links to its
+own page, and the home contact panel keeps “Let’s start with your question.”
+My work returns to “Who I work with.” with one introductory paragraph and one
+paragraph plus a practical question per audience. Professionals remain explicit
+in the introduction and individual-client copy. The page title matches its H1.
+The shorter contact invitations keep all existing email and telephone paths.
+
+Photography, typography, colours, icon geometry, G7 content, credentials, insurer
+assets, new-tab insurer links, and preview noindex/nofollow are retained. No new
+services or specialisms are asserted. The holding branch remains unchanged.
+
+Full WSL lint passed, followed by focused lint, full type checking, and a
+production build. `git diff --check` passed. The existing preview service was
+restarted with the reviewed build; the tunnel URL was retained. All five public
+routes returned HTTP 200 with one H1 and preview noindex/nofollow.
+
+Visually reviewed Home and My work at 1440 × 900, 768 × 1024, 390 × 844, and
+320 × 740. Checked full-page composition, copy wrapping, photography, all nine
+loaded insurer marks, contact details, and horizontal overflow. The desktop
+home hero returns to its holding-version height; the first My work audience
+card starts near 603 px on mobile, down from 886 px in the expanded version.
+The #outlook and audience anchors transfer focus, Connections and desktop
+navigation reach the intended routes, and the mobile menu closes on Escape
+and route selection with visible keyboard focus. Email/phone destinations and
+nine new-tab insurer targets are retained. Browser warnings/errors were empty.
+Review captures are in ignored `.local/review/refinement-2026-12-01/`.
