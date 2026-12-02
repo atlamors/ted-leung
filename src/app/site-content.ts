@@ -33,7 +33,7 @@ export const group7 = {
   name: "Group\u00a07 Insurance Brokers",
   legalName: "Group\u00a07 Insurance Brokers Inc.",
   href: "https://www.group7insurance.ca/",
-  logo: { src: "/images/logos/group-7.jpg", width: 277, height: 98, name: "Group 7 Insurance" },
+  logo: { src: "/images/logos/group-7.png", width: 300, height: 107, name: "Group 7 Insurance" },
   pillars: [
     { title: "Relationships", copy: "People come before policies, with time taken to understand each client’s life, family, business, and goals." },
     { title: "Trust", copy: "Honesty, transparency, and consistency build trust without pressure or unnecessary jargon." },

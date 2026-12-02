@@ -19,7 +19,7 @@ export function Arrow({ down = false }: { down?: boolean }) {
 export function Group7Mark() {
   const logo = group7.logo;
   return <a href={group7.href} className={styles.companyMark} aria-label={`Visit ${group7.name}`}>
-    <Image src={logo.src} alt={logo.name} width={logo.width} height={logo.height} sizes="144px" />
+    <Image src={logo.src} alt={logo.name} width={logo.width} height={logo.height} unoptimized />
   </a>;
 }
 

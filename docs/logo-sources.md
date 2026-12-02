@@ -19,8 +19,8 @@ Attachment order and accessible company identities are retained.
 The eight SVGs retain source geometry. No logos were guessed, traced, or
 generated. All nine images are displayed with a CSS grayscale filter and 80%
 opacity on transparent, borderless surfaces (updated November 26, 2026),
-including on hover, preserving white lettering and tonal details. The G7 artwork remains
-the supplied original colour mark. No dependencies or external image
+including on hover, preserving white lettering and tonal details. The G7 artwork retains
+its original colour treatment; its transparent source is recorded below. No dependencies or external image
 requests were added. The December 1 update below adds insurer
 links at the user's request.
 
@@ -32,6 +32,16 @@ vector or artificially upscaled. Both checkerboard backgrounds are eliminated.
 SVGs were inspected for external references and executable content. The only
 public files are prepared logos. Downloaded pages/PDFs, extraction utilities,
 review captures, and the superseded email assets remain in ignored `.local/`.
+
+## Group 7 transparent artwork - December 1, 2026
+
+Replaced the supplied JPEG with the transparent [300 × 107 PNG from Group 7's
+official website](https://www.group7insurance.ca/wp-content/uploads/2023/04/1-300x107.png),
+stored unmodified as `group-7.png`. Its colours, proportions, and alpha channel
+are preserved. The homepage displays it at 48 px wide within the company-name
+link, replacing the separate 144 px logo row. About and footer retain their
+existing logo sizes and use the same transparent asset. These small PNGs are
+served directly without format conversion.
 
 ## Deferred identity review
 
