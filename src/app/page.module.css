@@ -117,8 +117,6 @@
 
 .companyTextLink { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--guide); }
 .companyTextLink:hover { text-decoration-color: currentColor; }
-.identityCompany { display: inline-flex; align-items: center; gap: 8px; vertical-align: middle; }
-.identityCompany img { display: block; width: 48px; height: auto; flex: none; }
 .companyMark { display: flex; align-items: center; width: 144px; max-width: 100%; min-height: 44px; margin-top: 18px; }
 .companyMark img { display: block; width: 100%; height: auto; object-fit: contain; }
 

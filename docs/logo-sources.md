@@ -38,9 +38,9 @@ review captures, and the superseded email assets remain in ignored `.local/`.
 Replaced the supplied JPEG with the transparent [300 × 107 PNG from Group 7's
 official website](https://www.group7insurance.ca/wp-content/uploads/2023/04/1-300x107.png),
 stored unmodified as `group-7.png`. Its colours, proportions, and alpha channel
-are preserved. The homepage displays it at 48 px wide within the company-name
-link, replacing the separate 144 px logo row. About and footer retain their
-existing logo sizes and use the same transparent asset. These small PNGs are
+are preserved. The homepage identity uses a text-only company link at the user's
+request. About and footer retain their existing logo sizes and use the same
+transparent asset. These small PNGs are
 served directly without format conversion.
 
 ## Deferred identity review
