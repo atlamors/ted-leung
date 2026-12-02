@@ -36,7 +36,8 @@ export default function Home() {
             <div className={styles.introduction}>
               <div className={styles.identity}>
                 <Eyebrow>Ted Leung</Eyebrow>
-                <p>{profile.role},{" "}<a href={group7.href} className={`${styles.companyTextLink} ${styles.identityCompany}`}>
+                <p>{profile.role}</p>
+                <p><a href={group7.href} className={`${styles.companyTextLink} ${styles.identityCompany}`}>
                   <Image src={group7.logo.src} alt="" width={group7.logo.width} height={group7.logo.height} unoptimized />
                   <span>{group7.name}</span>
                 </a></p>
